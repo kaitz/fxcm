@@ -37,6 +37,7 @@ Sorted by compressed size.
 |fxcm v15|1000000000|133766633|24533|1834|
 |[fxcm_text v1](https://github.com/kaitz/fxcm/releases/tag/text_v1)|1000000000|132351518|22594|1842|
 |[fxcm_text v2](https://github.com/kaitz/fxcm/releases/tag/text_v2)|1000000000|131912662|23933|1843|
+|[paq8px_v217 -8](https://encode.su/threads/342-paq8px?p=90687&viewfull=1#post90687)|1000000000|135133991| 93545 |2182|
 
 ## enwik8 + transforms
 | |Transforms|Size|Compressed|Time sec|Memory MB
