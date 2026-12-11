@@ -21,6 +21,7 @@ Sorted by compressed size.
 |[paq8px_v217 -8](https://github.com/hxim/paq8px/tree/553024fcb4a5a4dfa16204d0313fd4ee43e5a8ac)|100000000|16379368|19236|2182|
 |[fxcm_text v1](https://github.com/kaitz/fxcm/releases/tag/text_v1)|100000000|16371534|2341|1842|
 |[fxcm_text v2](https://github.com/kaitz/fxcm/releases/tag/text_v2)|100000000|16330527|2469|1843|
+|[paq8px_v218 -8](https://encode.su/threads/342-paq8px?p=90678&viewfull=1#post90678)|100000000|16352701|14982|2205|
 
 
 ## enwik9
